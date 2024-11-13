@@ -10,7 +10,7 @@ Platforma Arcgis provozována společností ESRI se soustřeďuje na vytvářen�
  * Feature Layer (= GISová mapka, ke které můžeme připojit datovou tabulku; využívá se pro vytvoření OD)
  * Stránky Arcgis Hubu
  * Map Story (=textový editor Arcgis Online, ve kterém se dají vytvářet textové dokumenty s externí grafikou; jedná tedy o Analýzy, měsíční shrnutí a články.)
- * Document Link (=jedná se o url odkazy na externí disk, čímž skrz něj si můžou uživatelé stáhnout data daného grafu. Využíváme jej také jako předmět pomocí něhož můžu uživatelé vyhledávat ve vyhledávači
+ * Document Link (=jedná se o url odkazy na externí disk, skrz něj si můžou uživatelé stáhnout data daného grafu. Využíváme jej také jako předmět pomocí něhož můžu uživatelé vyhledávat ve vyhledávači
 ### Katalog
 Na URL [www.datalk.cz/api/feed/dcat-us](https://www.datalk.cz/api/feed/dcat-us/1.1.json) pro DCAT-US, [www.datalk.cz/api/feed/dcat-ap](https://www.datalk.cz/api/feed/dcat-ap/2.0.1.json) pro DCAT-AP, se nachází statický katalog všech zveřejněných položek Datového portálu. Položky v tomto případě jsou výše jmenovanné v seznamu. Formát metadat a co všechno si zapisují se dá změnit, či podívat na...
 
