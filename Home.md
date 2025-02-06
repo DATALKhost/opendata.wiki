@@ -16,3 +16,4 @@ Na URL [www.datalk.cz/api/feed/dcat-us](https://www.datalk.cz/api/feed/dcat-us/1
 Tam dostaneme zadání této adresy **NÁZEVSTRÁNKY.hub.arcgis.com/content/edit**. Kde NÁZEVSTRÁNKY je námy zadaný název. V tomto kontextu tím, že napíšeme **datalk-kulk.hub.arcgis.com/content/edit** se dostaneme na stránku níže:
 ![Snímek obrazovky 2024-11-13 153850](https://github.com/user-attachments/assets/36b45096-66e5-49e8-a508-9e822b7fbab1)
 V **konfiguraci zdrojů** pak můžeme změnit strukturu metadat.
+![obrazek](https://github.com/user-attachments/assets/260c6c36-b498-4d5d-b4dd-38bd404b77e2)
